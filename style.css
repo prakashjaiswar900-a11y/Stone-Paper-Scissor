@@ -1,0 +1,137 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(11, 124, 189);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+  
+}
+
+.gamebody{
+    height: 40rem;
+    width: 30rem;
+    background-color: white;
+    border: 4px solid rgb(0, 3, 6);
+    border-radius: 15px;
+
+}
+.head{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.head,h1,.vs,p,.scr-board,.scr-text,.choise{
+    background-color: white;
+       border-radius: 20px;
+       
+       
+       
+}
+
+.vs{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    margin-top: 3rem;
+    font-weight: 700;
+    font-size:2rem ;
+}
+.display{
+    background-color: white;
+    height: 10rem;
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+        font-weight: 700;
+    font-size:2rem ;
+}
+.you,.cup{
+    font-size: 5rem;
+        margin-left: 3rem;
+    margin-right: 3rem;
+
+}
+
+.scr-board{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem; margin-left: 3rem;
+    margin-right: 3rem;
+    font-weight: 700;
+    font-size:1.5rem ;
+}
+.scr-text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+    height: 4rem;
+}
+.d-win,.d-loss,.d-draw{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: 2px solid black;
+    padding-left: 8px;
+    padding-right: 8px;
+    border-radius: 20px;
+    height: 2.3rem;
+    
+}
+p,span{
+    border-radius: 20px;
+
+}
+.text{
+    background-color: rgb(29, 29, 29);
+    color: white;
+    height: 2.5rem;
+    width: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+.choise{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0.5rem;
+    height: 7rem;
+    
+}
+
+button{
+  margin-left: 2rem;
+  margin-right: 2rem;
+  height: 5rem;
+  width: 5rem;
+  font-size: 2.5rem;
+  border-radius: 50%;
+  border: 2px solid black;
+  background-color: black;
+  rotate: calc(-90deg);
+  cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(165, 162, 162);
+}
+.win,.Draw,.loss{
+    background-color: white;
+}
+
